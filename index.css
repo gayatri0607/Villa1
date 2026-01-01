@@ -1,0 +1,820 @@
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 65px;
+    font-size: larger;
+    color: rgb(16, 99, 224);
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 3;
+}
+nav ul li a.active {
+    color: orangered;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(16, 99, 224);
+    transition: color 0.3s ease;
+    font-family: sans-serif;
+}
+
+nav ul li a:hover {
+    color: orangered;
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    font-family: sans-serif;
+}
+
+.orange-box1 {
+    background-color: orangered;
+    border-radius: 50%;
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    bottom: 5px;
+    right: 310px;
+}
+
+.orange-box1 i {
+    color: black;
+    margin-top: 15px;
+    margin-left: 15px;
+}
+
+nav .span2 {
+    margin-top: 10px;
+    width: 200px;
+    background-color: black;
+    border-radius: 30px;
+    padding: 10px;
+    color: #fff;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+}
+
+/*2ndpagemain*/
+.main {
+    height: 100vh;
+    width: 100vw;
+    padding: 50px;
+    background-image: url(https://templatemo.com/templates/templatemo_591_villa_agency/assets/images/banner-01.jpg);
+    opacity: 0.9;
+}
+
+h2 {
+    font-size: larger;
+    align-items: center;
+    font-size: 5em;
+    color: aliceblue;
+    padding: 50px;
+}
+
+.bottom-icon {
+    height: 80px;
+    width: 80px;
+    background-color: rgb(243, 119, 11);
+    position: absolute;
+    border-radius: 50%;
+    margin-left: 70px;
+    bottom: 0px;
+    top: 579px;
+    color: rgb(21, 21, 22);
+
+}
+
+.bottom-icon i {
+    margin-top: 25px;
+    margin-left: 25px;
+    font-weight: 200;
+    font-size: 30px;
+}
+
+.page2 {
+    height: 100%;
+    background-color: white;
+    display: flex;
+}
+
+.page2-container {
+    display: flex;
+    margin-top: 100px;
+    gap: 40px;
+    position: relative;
+
+}
+
+.page2 img {
+    margin-top: 50px;
+    margin-left: 100px;
+
+}
+
+.page2 .span {
+    margin-top: 50px;
+    color: red;
+    font-size: 25px;
+    padding: 0%;
+    display: inline;
+
+}
+
+.text-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+}
+
+.headings {
+  font-weight: bold;
+  font-size: 28px;
+  line-height: 1.4;
+}
+.info-box {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  max-width: 450px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+
+.faq-item {
+  margin-top: 15px;
+  padding-left: 5px;
+}
+
+.faq-item summary {
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+  list-style: none;
+}
+
+.faq-item summary::marker {
+  display: none;
+}
+
+.faq-item p {
+  margin-left: 10px;
+  margin-top: 5px;
+  color: #555;
+}
+
+.page2 .span {
+
+    color: red;
+    font-size: 35px;
+    margin-left: 2px;
+}
+
+.page2 .headings {
+    margin-top: 15px;
+    padding: 0%;
+    margin-left: 15px;
+    font-size: 40px;
+    font-weight: 700;
+}
+.page2 .long-container hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 10px 0;
+}
+.long-container {
+    height: 600px;
+    width: 230px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 60px;
+    margin: 25px;
+    padding: 0%;
+    border-radius: 30px;
+    box-shadow: 2px 2px 5px black;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.long-container .div1 img {
+    margin-left: 10px;
+}
+
+.parent {
+    display: flex;
+}
+
+.div1 p {
+    margin-left: 10px;
+}
+
+.div2 p {
+    margin-top: 50px;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+/*3rdpage*/
+.page3 {
+    background-image: url(https://templatemo.com/templates/templatemo_591_villa_agency/assets/images/video-bg.jpg);
+    margin-top: 80px;
+    height: 100vh;
+    width: 100vw;
+
+
+}
+
+h6 {
+    color: #ee626b;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+
+}
+
+.video h2 {
+    margin-top: 0px;
+    font-size: 40px;
+    font-weight: 900;
+    text-transform: capitalize;
+    line-height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-section {
+    position: relative;
+    width: 800px;
+    margin: 50px auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.video-section img {
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+}
+
+.video-section a {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-26px, -26px);
+    width: 52px;
+    height: 52px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: inline-block;
+    text-align: center;
+    line-height: 52px;
+    color: #f35525;
+    outline: 15px solid rgba(254, 85, 37, 0.5);
+    font-size: 18px;
+    font-variant: normal;
+
+}
+
+a {
+    text-decoration: none !important;
+}
+
+/*4page*/
+.page4 {
+    height: 40vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    gap: 40px;
+    margin-top: 200px;
+}
+
+.page4 .box {
+    width: 250px;
+    height: 100px;
+    background-color: rgb(247, 222, 213);
+    border-radius: 20px;
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+    margin-left: 90px;
+    color: rgb(241, 111, 63);
+    position: relative;
+    box-shadow: 3px 3px 3px black;
+
+}
+
+.page4 .box p {
+    font-size: 2em;
+    font-weight: 800;
+    margin: 25px;
+}
+
+.orange-box {
+
+    background-color: orangered;
+    border-radius: 50%;
+    right: -2px;
+    margin-left: 10px;
+    bottom: 70px;
+    position: absolute;
+    height: 50px;
+    width: 50px;
+}
+
+.text-container2 {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    color: black;
+}
+
+/*5th page */
+.page5 {
+    height: 50vh;
+    width: 100vw;
+    background-color: whitesmoke;
+    display: flex;
+}
+
+.page5 .text-container span {
+    font-size: 1em;
+    font-weight: 700;
+    color: red;
+    margin-top: 25px;
+    text-transform: uppercase;
+}
+
+.page5 .text-container {
+
+    margin-left: 100px;
+}
+
+.page5 .text-container p {
+    font-size: 2.5em;
+    font-weight: 900;
+}
+
+.page5 .multiple-div {
+    display: flex;
+    flex-direction: row;
+}
+
+.page5 .small-div:hover {
+    background-color: rgb(241, 161, 10);
+    color: white;
+}
+
+.page5 .small-div {
+    height: 50px;
+    width: 150px;
+    background-color: orangered;
+    border-radius: 10px;
+    margin-left: 110px;
+    margin-top: 150px;
+    font-weight: 600;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/*page6*/
+.page6 {
+    height: 85vh;
+    width: 100vw;
+    background-color: whitesmoke;
+}
+
+.page6 .long-container {
+    margin-left: 100px;
+    padding: 20px;
+    height: 350px;
+    width: 200px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.page6 .parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+}
+
+.page6 .div2 p {
+    margin: 0;
+    font-size: 1.5em;
+    color: #333;
+    font-weight: 600;
+}
+
+.page6 .div1 p {
+    margin: 0;
+    font-size: 1em;
+    color: gray;
+}
+
+.page6 .long-container hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 10px 0;
+}
+
+.page6 {
+    display: flex;
+    gap: 70px;
+}
+
+.page6 .text-container {
+    margin-top: 0px;
+    width: 200px;
+    color: grey;
+    font-family: sans-serif;
+    font-size: small;
+    line-height: 25px;
+}
+
+.page6 .text-container h4 {
+    font-weight: 800;
+    color: black;
+    font-weight: bold;
+
+}
+
+.page6 .orange-box2 {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: #f35525;
+    margin-top: 370px;
+    right: 340px;
+    position: absolute;
+    z-index: 100;
+}
+
+.span3 {
+    width: 200px;
+    background-color: black;
+    border-radius: 30px;
+    padding: 10px;
+    position: relative;
+    margin-top: 15px;
+    font-size: medium;
+    color: whitesmoke;
+}
+
+.orange-box2 i {
+    color: black;
+    top: 30px;
+    left: 30px;
+    margin-top: 17px;
+    margin-left: 17px;
+    font-weight: 600;
+    font-size: larger;
+
+}
+
+/* page7 */
+.page7 {
+    height: 250vh;
+    width: 100vw;
+    background-color: white;
+
+}
+
+.page7 .card-container1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 60px;
+}
+
+.page7 .card-container .heading {
+
+    margin-left: 500px;
+}
+
+.page7 .heading span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f35525;
+    font-size: larger;
+    margin-top: 100px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.page7 .heading h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    line-height: 40px;
+    font-weight: 800;
+}
+
+.page7 .card {
+    flex: 1 1 calc(33.33% - 40px);
+    /* 3 per row, accounting for gap */
+    max-width: 400px;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+}
+
+.page7 .card img {
+    margin: 30px;
+    border-radius: 10px;
+    width: calc(100% - 60px);
+    height: auto;
+}
+
+.page7 .card .span-container {
+    display: flex;
+    gap: 40px;
+    margin-left: 50px;
+}
+
+.page7 .card .span-container span {
+    background-color: rgb(233, 210, 180);
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.page7 .card .span-container p {
+    display: inline-block;
+    margin: 0%;
+    color: orangered;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.page7 .card h3 {
+    margin-left: 25px;
+    font-size: larger;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-self: start;
+
+}
+
+.page7 .card ul li {
+    margin-right: 10px;
+    font-size: 21px;
+    list-style: none;
+    display: inline-block;
+    gap: 30px;
+    color: gray;
+}
+
+.page7 .card ul li span {
+    color: black;
+    font-weight: 600;
+}
+
+.page7 hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 10px 0;
+}
+
+.page7 .card button {
+    background-color: black;
+    color: aliceblue;
+    border-radius: 25px;
+    padding: 6px;
+    width: 60%;
+    margin-top: 20px;
+    margin-left: 60px;
+    text-decoration: none;
+    box-shadow: 3px 3px 3px gray;
+
+
+}
+
+.page7 .card button:hover {
+    background-color: rgb(237, 99, 49);
+    box-shadow: 3px 3px 3px gray;
+
+}
+
+/*footer */
+.footer {
+    height: 100vh;
+    width: 100vw;
+    gap: 200px;
+
+
+}
+
+
+.footer-content {
+    display: flex;
+
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.map-container {
+    flex: 1;
+    min-width: 300px;
+    max-width: 700px;
+    height: 450px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.footer .form,
+.form {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    background-color: whitesmoke;
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 5px 5px 5px gray;
+    line-height: 40px;
+    font-family: sans-serif;
+}
+
+.form input {
+    width: 100%;
+    border-radius: 25px;
+    height: 25px;
+    background-color: rgb(234, 234, 245);
+    padding-left: 20px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+.form textarea {
+    width: 100%;
+    height: 150px;
+    padding: 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(234, 234, 245);
+    resize: none;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.form button {
+    background-color: black;
+    color: azure;
+    height: 40px;
+    width: 130px;
+    border-radius: 25px;
+    margin-top: 20px;
+    font-size: large;
+    border: none;
+}
+
+.footer .form button:hover {
+    background-color: orangered;
+    cursor: pointer;
+
+}
+
+.card-container {
+    display: flex;
+    gap: 100px;
+    margin-left: 40px;
+}
+
+.footercard1 {
+    height: 150px;
+    width: 200px;
+    background-color: white;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px grey;
+
+
+}
+
+.card1-content {
+    display: flex;
+    flex-direction: row;
+}
+
+.footercard2 {
+    height: 150px;
+    width: 200px;
+    background-color: white;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px gray;
+
+}
+
+.footer .card1-para {
+    color: gray;
+    margin-left: 20px;
+
+}
+
+.footer .card1-icon {
+    margin-left: 20px;
+    margin-top: 20px;
+
+}
+
+.footer .card1-heading {
+
+    font-size: 25px;
+    font-weight: 700;
+    margin-left: 20px;
+}
+
+.footer .card2-heading {
+
+    font-size: 20px;
+    font-weight: 700;
+    margin-left: 20px;
+}
+
+.footer .card2-icon {
+    margin-left: 20px;
+    margin-top: 15px;
+
+}
+
+.card2-content {
+    display: flex;
+    flex-direction: column;
+    line-height: 10px;
+}
+
+
+.footer .card2-para {
+    color: gray;
+    margin-left: 20px;
+}
+
+.last-part {
+    width: 100vw;
+    height: 100px;
+    background-color: black;
+}
+
+.last-part h3 {
+    color: white;
+    padding: 40px;
+    margin-left: 100px;
+
+
+}
